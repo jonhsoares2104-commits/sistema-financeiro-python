@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "API Financeira",
+      "type": "python",
+      "request": "launch",
+      "module": "financeiro",
+      "args": [
+        "--db",
+        "financeiro.db",
+        "serve",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8000"
+      ],
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Seed do Banco",
+      "type": "python",
+      "request": "launch",
+      "module": "financeiro",
+      "args": [
+        "--db",
+        "financeiro.db",
+        "seed"
+      ],
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}

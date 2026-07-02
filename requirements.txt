@@ -1,0 +1,2 @@
+# A versao atual usa apenas a biblioteca padrao do Python.
+# Mantido para facilitar evolucao futura com FastAPI, SQLAlchemy, pandas etc.

@@ -1,0 +1,9 @@
+[project]
+name = "sistema-financeiro-python"
+version = "1.0.0"
+description = "Sistema financeiro local com SQLite, API REST e CLI."
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.unittest]
+start-dir = "tests"

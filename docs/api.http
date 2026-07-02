@@ -1,0 +1,51 @@
+@baseUrl = http://127.0.0.1:8000
+
+### Health
+GET {{baseUrl}}/health
+
+### Seed
+POST {{baseUrl}}/seed
+
+### Listar contas
+GET {{baseUrl}}/accounts
+
+### Criar conta
+POST {{baseUrl}}/accounts
+Content-Type: application/json
+
+{
+  "name": "Conta Principal",
+  "type": "checking",
+  "opening_balance": 1000
+}
+
+### Listar categorias
+GET {{baseUrl}}/categories
+
+### Criar categoria de despesa
+POST {{baseUrl}}/categories
+Content-Type: application/json
+
+{
+  "name": "Mercado",
+  "type": "expense"
+}
+
+### Criar transacao
+POST {{baseUrl}}/transactions
+Content-Type: application/json
+
+{
+  "account_id": 1,
+  "category_id": 1,
+  "type": "income",
+  "amount": 2500,
+  "description": "Recebimento",
+  "occurred_on": "2026-07-01"
+}
+
+### Resumo
+GET {{baseUrl}}/reports/summary
+
+### Fluxo de caixa mensal
+GET {{baseUrl}}/reports/cashflow?month=2026-07
